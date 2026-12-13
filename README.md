@@ -82,14 +82,14 @@ CodeVault/
 |----------|---------:|
 | Codeforces | 296 |
 | HackerRank | 190 |
-| LeetCode | 186 |
+| LeetCode | 187 |
 | BeeCrowd | 56 |
 | Coding Ninjas | 51 |
 | UVA | 43 |
 | CodeChef | 16 |
 | GeeksforGeeks | 12 |
 | VJudge | 12 |
-| **Total** | **862** |
+| **Total** | **863** |
 
 </td>
 <td valign="top">
@@ -104,15 +104,15 @@ CodeVault/
 | Python | 44 |
 | JavaScript | 19 |
 | C# | 11 |
-| SQL | 10 |
-| **Total** | **933** |
+| SQL | 11 |
+| **Total** | **934** |
 
 </td>
 </tr>
 </table>
 <!-- END_STATS -->
 
-> Last updated: <!-- START_LAST_UPDATED -->2026-12-13 06:27 UTC<!-- END_LAST_UPDATED -->
+> Last updated: <!-- START_LAST_UPDATED -->2026-12-13 06:36 UTC<!-- END_LAST_UPDATED -->
 
 ---
 
