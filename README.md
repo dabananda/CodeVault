@@ -81,7 +81,7 @@ CodeVault/
 | Platform | Solved |
 |----------|---------:|
 | Codeforces | 296 |
-| LeetCode | 191 |
+| LeetCode | 192 |
 | HackerRank | 190 |
 | BeeCrowd | 56 |
 | Coding Ninjas | 51 |
@@ -89,7 +89,7 @@ CodeVault/
 | CodeChef | 16 |
 | GeeksforGeeks | 12 |
 | VJudge | 12 |
-| **Total** | **867** |
+| **Total** | **868** |
 
 </td>
 <td valign="top">
@@ -100,19 +100,19 @@ CodeVault/
 |----------|----------:|
 | C++ | 668 |
 | C | 113 |
-| Java | 73 |
+| Java | 74 |
 | Python | 44 |
 | JavaScript | 19 |
 | C# | 11 |
 | SQL | 11 |
-| **Total** | **939** |
+| **Total** | **940** |
 
 </td>
 </tr>
 </table>
 <!-- END_STATS -->
 
-> Last updated: <!-- START_LAST_UPDATED -->2026-12-17 07:38 UTC<!-- END_LAST_UPDATED -->
+> Last updated: <!-- START_LAST_UPDATED -->2026-12-19 15:37 UTC<!-- END_LAST_UPDATED -->
 
 ---
 
